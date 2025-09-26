@@ -1,0 +1,74 @@
+body{
+    color:rgb(220, 220, 250);
+    background:rgb(150, 130, 170);
+    margin: 20px;
+    font-family: "Rubik", sans-serif;
+    margin-bottom: 75px;
+}
+
+header{
+    border-top: 20px;
+    border-bottom: 5px;
+    border-left: 20px;
+    font-size: 32px;
+    color: rgb(220, 220, 250);
+}
+
+.subtitulo{
+    font-size: 20px;
+    padding: 5px;
+    border-bottom: solid 10px rgb(220, 220, 250);
+}
+
+.chamada{
+    background:rgb(220, 220, 250);
+    color:rgb(150, 130, 170); 
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada_texto{
+    margin-right: 10%;
+} 
+
+img{
+    height: 200px;
+}
+
+h1{
+    font-size: 40px;
+}
+
+p{
+    font-size: 20px;
+}
+
+.categoria-videos{
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+}
+
+.categoria{
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.categoria-videos img{
+    opacity: 0.8;
+}
+
+.categoria-videos img:hover{
+    opacity: 1.0;
+    border: 2px solid rgb(220, 220, 250);
+}
+
+.categoria h2{
+    color:rgb(220, 220, 250);
+}
+
+.hominho{
+    padding-top:500px;
+}
